@@ -1,0 +1,14 @@
+# Configurações locais
+.env
+
+# Dependências
+/vendor/
+/node_modules/
+
+# Logs
+*.log
+/storage/logs/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
